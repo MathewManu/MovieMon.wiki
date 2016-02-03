@@ -22,6 +22,6 @@ This should open the db otherwise read [here](http://www.manning-source.com/book
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=name&sortType=desc
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=name&sortType=asc
 
-### Sorting based on imdbId
+### Sorting based on imdb ratings
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=desc
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=asc
