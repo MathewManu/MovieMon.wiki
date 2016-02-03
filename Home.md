@@ -12,5 +12,16 @@ Extract the zip file generated. Run the script mybat.bat from command prompt wit
     set CLASSPATH=C:\Program Files\MovieMon\lib\hsqldb-2.3.3.jar
     java org.hsqldb.util.DatabaseManager
 Once the application is opened, choose type as Standalone.   
-Modify the url so that it points to the db file location. eg : jdbc:hsqldb:file:C:\Program Files\MovieMon\db\MovieMonDb   
+Modify the url so that it points to the db file location. eg : jdbc:# hsqldb:file:C:\Program Files\MovieMon\db\MovieMonDb   
 This should open the db otherwise read [here](http://www.manning-source.com/books/bayern/bayern_ch_hsqldb.pdf). 
+
+
+
+# REST URLs to be used <Update this as and when implemented>
+### Sorting based on name
+http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=name&sortType=desc
+http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=name&sortType=asc
+
+### Sorting based on imdbId
+http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=desc
+http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=asc
