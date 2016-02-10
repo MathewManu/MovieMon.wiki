@@ -25,3 +25,6 @@ http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=name&so
 ### Sorting based on imdb ratings
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=desc
 http://localhost:8080/moviemon/movies/sortedmovies?action=sort&sortParam=ratings&sortType=asc
+
+### Adding favorites
+POST : http://localhost:8080/moviemon/movies/favorites/{id}
